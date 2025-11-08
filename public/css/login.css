@@ -1,0 +1,117 @@
+/* Container com glassmorphism escuro */
+.login-container {
+    max-width: 420px;
+    margin: 80px auto;
+    padding: 50px 40px;
+    background: rgba(20, 20, 20, 0.75); /* fundo escuro translúcido */
+    border-radius: 18px;
+    backdrop-filter: blur(14px) saturate(160%);
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* Título */
+.login-container h1 {
+    text-align: center;
+    color: #f8f9fa;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+/* Inputs */
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #d1d1d1;
+    font-size: 15px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    background: rgba(40, 40, 40, 0.7);
+    font-size: 15px;
+    color: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.form-group input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #0d6efd;
+    background: rgba(55, 55, 55, 0.85);
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.4);
+}
+
+/* Botão */
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd, #1e90ff);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 14px rgba(13, 110, 253, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1e90ff, #00bfff);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(13, 110, 253, 0.4);
+}
+
+/* Links */
+.register-link {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #1e90ff;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+    transition: color 0.3s;
+}
+
+.register-link a:hover {
+    color: #00bfff;
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .login-container {
+        margin: 40px 20px;
+        padding: 40px 25px;
+    }
+    
+    .login-container h1 {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+}

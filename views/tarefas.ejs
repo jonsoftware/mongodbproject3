@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="/css/tarefas.css">
+    <link rel="stylesheet" href="/css/style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>📋 Gerenciador de Tarefas</h2>
+            <p><%= description %></p>
+        </div>
+
+        <!-- FORMULÁRIO CORRIGIDO E ALINHADO -->
+        <div class="card">
+            <h3>➕ Adicionar Nova Tarefa</h3>
+            <form id="form-tarefa" class="form-grid">
+                <!-- Título -->
+                <div class="form-group">
+                    <label for="titulo">📝 Título *</label>
+                    <input type="text" id="titulo" class="form-control" 
+                           placeholder="Digite o título da tarefa..." required>
+                </div>
+                
+                <!-- Descrição -->
+                <div class="form-group">
+                    <label for="descricao">📋 Descrição</label>
+                    <input type="text" id="descricao" class="form-control" 
+                           placeholder="Descrição opcional">
+                </div>
+                
+                <!-- Prioridade -->
+                <div class="form-group">
+                    <label for="prioridade">🚨 Prioridade</label>
+                    <select id="prioridade" class="form-control">
+                        <option value="baixa">Baixa</option>
+                        <option value="media" selected>Média</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                </div>
+                
+                <!-- Botão -->
+                <div class="form-group">
+                    <button type="submit" class="btn-primary">
+                        ➕ Adicionar
+                    </button>
+                </div>
+            </form>
+            
+            <!-- Dica abaixo do formulário -->
+            <small style="color: #666; font-style: italic; margin-top: 10px; display: block;">
+                💡 Digite suas tarefas acima e clique em "Adicionar"
+            </small>
+        </div>
+
+        <!-- ESTATÍSTICAS -->
+        <div class="card">
+            <h3>📊 Estatísticas</h3>
+            <div class="stats-grid">
+                <div class="stats-card">
+                    <h4 id="total-tarefas" style="color: #007bff; margin: 0; font-size: 2em;">0</h4>
+                    <p style="margin: 5px 0 0 0; color: #666;">Total</p>
+                </div>
+                <div class="stats-card">
+                    <h4 id="tarefas-concluidas" style="color: #28a745; margin: 0; font-size: 2em;">0</h4>
+                    <p style="margin: 5px 0 0 0; color: #666;">Concluídas</p>
+                </div>
+                <div class="stats-card">
+                    <h4 id="tarefas-pendentes" style="color: #ffc107; margin: 0; font-size: 2em;">0</h4>
+                    <p style="margin: 5px 0 0 0; color: #666;">Pendentes</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FILTROS -->
+        <div class="card">
+            <h3>🔍 Filtros</h3>
+            <div class="task-filters">
+                <button class="filter-btn active" data-filter="todas">Todas</button>
+                <button class="filter-btn" data-filter="pendentes">Pendentes</button>
+                <button class="filter-btn" data-filter="concluidas">Concluídas</button>
+                <button class="filter-btn" data-filter="alta">Prioridade Alta</button>
+                <button class="filter-btn" data-filter="media">Prioridade Média</button>
+                <button class="filter-btn" data-filter="baixa">Prioridade Baixa</button>
+            </div>
+        </div>
+
+        <!-- LISTA DE TAREFAS -->
+        <div class="card">
+            <h3>📝 Suas Tarefas</h3>
+            <div id="lista-tarefas">
+                <p>⏳ Carregando tarefas...</p>
+            </div>
+        </div>
+
+        <!-- AÇÕES -->
+        <div class="card">
+            <h3>⚙️ Ações</h3>
+            <p>Gerencie suas tarefas em tempo real:</p>
+            <div class="api-buttons" style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <button class="btn" onclick="gerenciadorTarefas.carregarTarefas()">🔄 Atualizar Lista</button>
+                <button class="btn" onclick="gerenciadorTarefas.limparConcluidas()">🧹 Limpar Concluídas</button>
+                <a href="/dashboard" class="btn">📊 Ver Dashboard</a>
+                <a href="/" class="btn">🏠 Página Inicial</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/js/tarefas-functions.js"></script>
+</body>
+</html>

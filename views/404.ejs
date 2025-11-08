@@ -1,0 +1,53 @@
+<link rel="stylesheet" href="/css/404.css">
+
+<div class="card" style="text-align: center;">
+    <h1 style="font-size: 4rem; color: #f87171; margin: 0;">404</h1>
+    <h2 style="color: #fbbf24; margin: 20px 0;">Página não encontrada</h2>
+    <p style="font-size: 1.2rem; margin-bottom: 30px;"><%= description %></p>
+    
+    <div style="background: rgba(0, 0, 0, 0.2); padding: 20px; border-radius: 10px; margin: 20px 0;">
+        <h3 style="color: #60a5fa; margin: 0 0 10px 0;">🔍 URL solicitada:</h3>
+        <code style="background: rgba(0, 0, 0, 0.3); padding: 10px; border-radius: 5px; font-family: monospace; color: #fbbf24;">
+            <%= requestedUrl %>
+        </code>
+    </div>
+    
+    <div style="margin: 30px 0;">
+        <h3 style="color: #60a5fa; margin: 0 0 20px 0;">🚀 Páginas disponíveis:</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+            <a href="/" style="color: #60a5fa; text-decoration: none; background: rgba(0, 0, 0, 0.2); padding: 15px; border-radius: 10px; transition: all 0.3s ease;">
+                <h4 style="margin: 0 0 5px 0;">🏠 Início</h4>
+                <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">Página principal</p>
+            </a>
+            <a href="/sobre" style="color: #60a5fa; text-decoration: none; background: rgba(0, 0, 0, 0.2); padding: 15px; border-radius: 10px; transition: all 0.3s ease;">
+                <h4 style="margin: 0 0 5px 0;">ℹ️ Sobre</h4>
+                <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">Informações do projeto</p>
+            </a>
+            <a href="/tarefas" style="color: #60a5fa; text-decoration: none; background: rgba(0, 0, 0, 0.2); padding: 15px; border-radius: 10px; transition: all 0.3s ease;">
+                <h4 style="margin: 0 0 5px 0;">📋 Tarefas</h4>
+                <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">Gerenciar tarefas</p>
+            </a>
+            <a href="/dashboard" style="color: #60a5fa; text-decoration: none; background: rgba(0, 0, 0, 0.2); padding: 15px; border-radius: 10px; transition: all 0.3s ease;">
+                <h4 style="margin: 0 0 5px 0;">📊 Dashboard</h4>
+                <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">Estatísticas e gráficos</p>
+            </a>
+            <a href="/contato" style="color: #60a5fa; text-decoration: none; background: rgba(0, 0, 0, 0.2); padding: 15px; border-radius: 10px; transition: all 0.3s ease;">
+                <h4 style="margin: 0 0 5px 0;">📞 Contato</h4>
+                <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">Informações de contato</p>
+            </a>
+        </div>
+    </div>
+    
+    <div style="margin: 30px 0;">
+        <a href="/" class="btn">🏠 Voltar ao Início</a>
+        <a href="javascript:history.back()" class="btn" style="margin-left: 10px;">⬅️ Voltar</a>
+    </div>
+</div>
+
+<style>
+a:hover {
+    background: rgba(96, 165, 250, 0.2) !important;
+    transform: translateY(-2px);
+}
+</style>
+
